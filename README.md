@@ -1,40 +1,86 @@
-# Kaustubh Agnihotram
+# Hi, I'm Kaustubh Agnihotram 👋
 
-Computer Science and Engineering undergraduate at Amrita Vishwa Vidyapeetham, currently exploring data science, machine learning, and data analytics.
+🎓 Computer Science and Engineering undergraduate at **Amrita Vishwa Vidyapeetham (2024–2028)**.
 
-I work primarily with Python and SQL, with experience using Pandas, NumPy, Matplotlib, Scikit-learn, and Streamlit to build data-driven applications.
+I'm interested in building practical software solutions, data-driven applications, and intelligent systems. I work primarily with Python, Java, and SQL, and enjoy exploring web development, machine learning, and application development.
 
-## Areas of Interest
+I enjoy solving technical problems, learning new technologies, and turning ideas into working applications.
 
-- Data Science
-- Machine Learning
-- Data Analytics
+## 🚀 Technical Skills
+
+**Programming Languages**
+- Python
+- Java
 - SQL
-- Artificial Intelligence
 
-## Technical Skills
+**Web Technologies**
+- HTML
+- CSS
+- JavaScript
 
-**Languages:** Python, Java, SQL  
-**Data & ML:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn  
-**Tools:** Git, GitHub, VS Code, Streamlit
+**Libraries & Frameworks**
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Streamlit
 
-## Selected Project
+**Databases**
+- SQL
 
-**InsightIQ — E-Commerce Customer Intelligence Platform**
+**Developer Tools**
+- Git
+- GitHub
+- VS Code
 
-An end-to-end application for analyzing e-commerce transaction data, customer behavior, revenue, RFM segmentation, and churn risk.
+**Core Concepts**
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
 
-Built with Python, Pandas, NumPy, Scikit-learn, and Streamlit.
+## 💻 Featured Project
 
-[Repository](https://github.com/Kaustubh7002-code/Ecommerce_Customer_Analytics) · [Live Demo](https://ecommercecustomeranalytics-5qphtkcnheakbpjhb7hktt.streamlit.app/)
+### [InsightIQ – E-Commerce Customer Intelligence Platform](https://github.com/Kaustubh7002-code/Ecommerce_Customer_Analytics)
 
-## Education
+An end-to-end application that analyzes e-commerce transaction data to understand customer behavior, purchasing patterns, revenue, and customer churn risk.
 
-B.Tech in Computer Science and Engineering  
-Amrita Vishwa Vidyapeetham · 2024–2028
+**Key Features**
+- Automatic dataset schema detection.
+- Customer segmentation using RFM analysis.
+- Machine-learning-based customer churn prediction.
+- Interactive dashboard for customer and revenue analytics.
+- Downloadable analytical reports.
 
-## Contact
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit.
 
-LinkedIn: https://www.linkedin.com/in/kaustubh-agnihotram-0a4530326/
+🔗 [View Source Code](https://github.com/Kaustubh7002-code/Ecommerce_Customer_Analytics) | [Live Demo](https://ecommercecustomeranalytics-5qphtkcnheakbpjhb7hktt.streamlit.app/)
 
-Email: kaustubhagnihotram4@gmail.com
+## 🏆 Achievements
+
+**ANRF-AISEHack National Hackathon**
+- Secured a Top 20 overall finish among 2,100+ participants.
+- Collaborated in a 5-member team to develop a deep-learning-based PM2.5 air pollution forecasting system for India.
+- Worked with a hybrid FNO2D + U-Net architecture and physics-informed features.
+
+## 📜 Certifications
+- IBM Python for Data Science
+- Oracle Generative AI
+- Kaggle Pandas
+
+## 🎯 Areas of Interest
+- Software Engineering
+- Application Development
+- Data Science and Analytics
+- Machine Learning
+- Web Technologies
+- Problem Solving
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Kaustubh Agnihotram](https://www.linkedin.com/in/kaustubh-agnihotram-0a4530326/)
+- **GitHub:** [Kaustubh7002-code](https://github.com/Kaustubh7002-code)
+- **Email:** kaustubhagnihotram4@gmail.com
+
+---
+
+⭐ Always learning, building, and improving.
