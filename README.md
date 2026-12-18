@@ -1,6 +1,6 @@
 # Hi, I'm Kaustubh Agnihotram 👋
 
-🎓 Computer Science and Engineering undergraduate at **Amrita Vishwa Vidyapeetham (2024–2028)**.
+Computer Science and Engineering undergraduate at **Amrita Vishwa Vidyapeetham (2024–2028)**.
 
 I'm interested in building practical software solutions, data-driven applications, and intelligent systems. I work primarily with Python, Java, and SQL, and enjoy exploring web development, machine learning, and application development.
 
